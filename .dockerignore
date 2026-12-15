@@ -1,10 +1,4 @@
-.git
-.idea
-*.tex
-*.aux
-*.log
-*.out
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.toc
+*
+!nginx.conf
+!index.html
+!resume_*.pdf

@@ -4,10 +4,4 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-*.toc
-*.bbl
-*.blg
-*.nav
-*.snm
-*.vrb
 .idea/
